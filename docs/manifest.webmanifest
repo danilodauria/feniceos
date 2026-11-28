@@ -1,0 +1,14 @@
+{
+  "name": "FeniceOS — un computer che funziona non è un rifiuto",
+  "short_name": "FeniceOS",
+  "description": "FeniceOS è un sistema operativo libero e gratuito, basato su Debian 12 con desktop MATE, che parte da chiavetta USB e dà nuova vita ai computer usati.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14232e",
+  "theme_color": "#14232e",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

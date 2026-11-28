@@ -17,6 +17,122 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/stile.css">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- Dati strutturati per i motori di ricerca: che cosa e FeniceOS e le domande frequenti.
+     Sono gli stessi valori di dati/iso.json e le stesse risposte scritte qui sotto:
+     non hanno nessun effetto sul disegno della pagina. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "FeniceOS",
+  "url": "https://danilodauria.github.io/feniceos/",
+  "applicationCategory": "OperatingSystem",
+  "operatingSystem": "Linux — Debian 12 «bookworm» · desktop MATE · 64 bit (amd64)",
+  "softwareVersion": "2.2",
+  "datePublished": "2026-10-13",
+  "fileSize": "2256076800",
+  "downloadUrl": "https://sourceforge.net/projects/feniceos/files/2.2/FeniceOS_x64.iso/download",
+  "installUrl": "https://danilodauria.github.io/feniceos/#chiavetta",
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://danilodauria.github.io/feniceos/download/FeniceOS_Libretto.pdf"
+  },
+  "license": "https://github.com/danilodauria/feniceos/blob/main/LICENSE",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "processorRequirements": "Processore a 64 bit (amd64)",
+  "memoryRequirements": "2 GB di RAM consigliati",
+  "storageRequirements": "Chiavetta USB da almeno 8 GB",
+  "inLanguage": "it",
+  "author": {
+    "@type": "Person",
+    "name": "Danilo D'Auria",
+    "url": "https://danilodauria.github.io/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Danilo D'Auria"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "it",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "La chiavetta non parte, il computer si avvia come sempre",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hai premuto il tasto del menu di avvio troppo tardi: spegni e riprova, premendolo a ripetizione appena accendi. Prova anche un'altra porta USB. Se la chiavetta non compare proprio, entra nel BIOS/UEFI e disattiva Secure Boot (annota la modifica per poterla ripristinare). Se non basta, ricrea la chiavetta con Rufus in modalità Immagine DD."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dopo il menu lo schermo resta nero",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Riavvia e scegli la modalità sicura per la grafica nel menu di avvio. Il libretto, al capitolo 14, raccoglie gli altri casi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Il Wi-Fi non funziona",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "FeniceOS cerca di includere i firmware delle schede più comuni (Intel, Realtek, Atheros, Broadcom), ma alcune schede ne richiedono altri. Nel frattempo usa il cavo di rete."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso installarla sul disco del computer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Questa edizione è solo live: non ha un installatore e non tocca il disco. È la scelta più sicura per aule e centri, dove ogni avvio riparte pulito."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dove finiscono i file che salvo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nella memoria del computer: allo spegnimento spariscono. Salva sempre su un'altra chiavetta, su un disco esterno o su un servizio online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funziona sui computer a 32 bit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No: FeniceOS è preparata per i processori a 64 bit (amd64). Quasi tutti i computer degli ultimi 15 anni lo sono."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Il Professore Digitale non parte («Il server locale non si è avviato»)",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Era un errore del pacchetto 3.5.2 del Professore Digitale, corretto nella 3.5.3. Lo script di FeniceOS prova sempre il programma prima di creare la ISO. Chiudi il messaggio, aspetta dieci secondi e riaprilo dal dock; se serve, riavvia. Il libretto ne parla al capitolo 6."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FeniceOS è gratuita anche per una scuola o un'associazione?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sì, sempre. Puoi copiarla, usarla e regalare le chiavette. Per i testi e la grafica di FeniceOS vale la licenza CC BY-NC-SA 4.0: cita l'autore e non usarli a scopo commerciale."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="salta" href="#scarica">Vai al download</a>

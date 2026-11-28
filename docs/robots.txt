@@ -1,0 +1,8 @@
+# FeniceOS — sito di download. © 2026 Danilo D'Auria, codice MIT.
+# Su GitHub Pages tutto ciò che sta nel repository è raggiungibile: qui dentro
+# non c'è niente di privato, questo file serve solo a guidare i motori di ricerca.
+User-agent: *
+Allow: /
+Disallow: /feniceos/404.html
+
+Sitemap: https://danilodauria.github.io/feniceos/sitemap.xml
