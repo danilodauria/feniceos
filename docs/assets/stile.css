@@ -56,8 +56,8 @@ pre code { background: none; padding: 0; color: inherit; }
 .azioni { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; }
 .bt { display: inline-flex; align-items: center; gap: .5rem; text-decoration: none; font-weight: 700; border-radius: 14px; padding: .8rem 1.3rem; font-size: 1rem;
   border: 2px solid transparent; cursor: pointer; font-family: inherit; line-height: 1.2; }
-.bt-fuoco { background: linear-gradient(180deg, #f08a3c, #d4581c); color: #fff !important; box-shadow: 0 6px 18px rgba(194,65,12,.35); }
-.bt-fuoco:hover { filter: brightness(1.07); }
+.bt-fuoco { background: linear-gradient(180deg, #c2520f, #a8410c); color: #fff !important; box-shadow: 0 6px 18px rgba(194,65,12,.35); }
+.bt-fuoco:hover { filter: brightness(.94); box-shadow: 0 8px 22px rgba(168,65,12,.42); }
 .bt-grande { font-size: 1.15rem; padding: 1rem 1.6rem; }
 .bt-vetro { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.35); color: #fff !important; }
 .bt-chiaro { background: var(--pannello); border-color: var(--linea); color: var(--ink) !important; }
