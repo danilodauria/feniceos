@@ -1,0 +1,17 @@
+{
+  "_nota": "Una voce per ogni versione pubblicata, la più recente per prima. Le voci si aggiungono a mano quando esce una ISO nuova: la pagina le mostra tutte e segna come «In download» quella che corrisponde alla versione di dati/iso.json.",
+  "versioni": [
+    {
+      "versione": "2.2",
+      "data": "2026-10-13",
+      "titolo": "Debian 12 con MATE, il Professore Digitale 3.5.3 e il libretto in edizione 2.2",
+      "voci": [
+        "Professore Digitale 3.5.3 incluso: corregge l'errore «Il server locale non si è avviato» della 3.5.2, e lo script di costruzione prova il programma prima di creare la ISO.",
+        "Libretto d'uso in edizione 2.2: 40 pagine, con il vademecum per chi usa il sistema (capitoli 1–14) e il manuale di creazione (15–24), più la versione da stampare su due pagine per foglio A4.",
+        "Centro FeniceOS e Fenice Ottimizza nel menu Applicazioni: RAM compressa, anti-blocco e pulizia per i computer con poca memoria.",
+        "Negozio dei programmi con i pacchetti Debian e Flathub; LibreOffice in italiano, Thunderbird e Claws Mail, Firefox ESR e Falkon.",
+        "Suono di avvio «Alba della Fenice» e sfondo omonimo, creati apposta per FeniceOS e liberi (licenza MIT)."
+      ]
+    }
+  ]
+}

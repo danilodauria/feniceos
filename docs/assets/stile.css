@@ -141,3 +141,17 @@ footer.piede .contenitore { display: grid; grid-template-columns: 1.3fr 1fr; gap
 @media (max-width: 480px) { .impronta { flex-direction: column; } .dati { grid-template-columns: 1fr; gap: 0 1rem; } .dati dd { margin-bottom: .4rem; } .bt-grande { width: 100%; justify-content: center; } }
 .bt { flex-wrap: wrap; justify-content: center; }
 .bt small { flex-basis: 100%; text-align: center; margin-top: .1rem; }
+
+/* ---- che cosa cambia (una voce per versione) ---- */
+.rilasci { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.rilascio { background: var(--pannello); border: 1px solid var(--linea); border-radius: var(--raggio); box-shadow: var(--ombra); padding: 1.2rem 1.4rem; }
+.rilascio.attuale { border: 2px solid var(--fuoco); }
+.rilascio .intestazione { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .8rem; }
+.rilascio h3 { margin: 0; font-size: 1.15rem; }
+.rilascio .quando { color: var(--ink2); font-size: .9rem; }
+.rilascio .etichetta { margin-left: auto; background: var(--morbido); color: var(--brace); border-radius: 999px; padding: .12rem .7rem; font-size: .82rem; font-weight: 700; }
+.rilascio .titolo-rilascio { margin: .55rem 0 .2rem; color: var(--ink2); }
+.rilascio ul { margin: .5rem 0 0; padding-left: 1.15rem; }
+.rilascio li { margin: .3rem 0; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .rilascio .etichetta { color: var(--oro); } }
+:root[data-theme="dark"] .rilascio .etichetta { color: var(--oro); }
