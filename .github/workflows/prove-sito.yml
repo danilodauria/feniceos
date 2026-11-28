@@ -1,0 +1,31 @@
+# Come si ferma: scheda Actions › «Prove del sito» › menu «…» › Disable workflow (Enable lo riaccende).
+# Dal file: commentare il blocco `on:` qui sotto. Un'esecuzione già partita va avanti: si annulla con «Cancel run».
+
+name: Prove del sito
+
+# A ogni push controlla il sito senza aprire un browser: dati della ISO (dati/iso.json),
+# file .sha256, valori scritti nella pagina e collegamenti interni. Così il controllo gira
+# ovunque, anche dove Chromium non c'è. Le prove complete restano in tests/test_sito.py
+# (Playwright), che si lanciano a mano su un PC con Chromium installato.
+on:
+  push:
+  workflow_dispatch:        # pulsante «Run workflow» nella scheda Actions
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prove-sito
+  cancel-in-progress: true
+
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    steps:
+      # Fissate all'impronta del commit, non all'etichetta: un'etichetta si può riscrivere.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Prove del sito (senza browser)
+        run: python3 tests/test_sito_senza_browser.py
